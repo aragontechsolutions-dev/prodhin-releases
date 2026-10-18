@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.6",
-  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.6/prodhin-1.1.6.apk",
+  "latestVersion": "1.1.8",
+  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.8/prodhin-1.1.8.apk",
   "mandatory": false,
-  "notes": "Licencia, clientes compartidos, cobros con cheque/transferencia y comprobante, historial completo paginado con detalle"
+  "notes": "Precio sugerido por cliente y arqueo de stock (reportar descuadres)"
 }
