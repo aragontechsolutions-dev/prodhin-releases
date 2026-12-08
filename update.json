@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.12",
-  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.12/prodhin-1.1.12.apk",
+  "latestVersion": "1.1.13",
+  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.13/prodhin-1.1.13.apk",
   "mandatory": false,
-  "notes": "Corrige cierre en Mis entregas al filtrar por un día y recupera la foto en Captar cliente"
+  "notes": "Corrige cierre en Mis entregas al filtrar por un día, recupera la foto en Captar cliente y muestra los clientes atendidos aunque se reasignen"
 }
