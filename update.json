@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.14",
-  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.14/prodhin-1.1.14.apk",
+  "latestVersion": "1.1.16",
+  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.16/prodhin-1.1.16.apk",
   "mandatory": false,
-  "notes": "Recupera la foto en Captar cliente cuando Android cierra la app con la cámara abierta"
+  "notes": "Existencia por fecha de vencimiento, cambio pelo a pelo, escaneo de códigos de barra y envasados en paquetes"
 }
