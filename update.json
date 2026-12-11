@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.18",
-  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.18/prodhin-1.1.18.apk",
+  "latestVersion": "1.1.19",
+  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.19/prodhin-1.1.19.apk",
   "mandatory": false,
-  "notes": "Varias fechas por producto al entregar, fecha sugerida desde la carga del camion y recordatorio de conteo"
+  "notes": "Detalle de entrega por fecha, escaneo mas confiable y pantallas que no se caen si falta una migracion"
 }
