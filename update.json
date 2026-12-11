@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.19",
-  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.19/prodhin-1.1.19.apk",
+  "latestVersion": "1.1.20",
+  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.20/prodhin-1.1.20.apk",
   "mandatory": false,
-  "notes": "Detalle de entrega por fecha, escaneo mas confiable y pantallas que no se caen si falta una migracion"
+  "notes": "Carga del dia segun lo que vende cada local y lista de cambios y retiros de la ruta"
 }
