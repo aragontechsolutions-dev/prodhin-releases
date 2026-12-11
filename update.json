@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.17",
-  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.17/prodhin-1.1.17.apk",
+  "latestVersion": "1.1.18",
+  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.18/prodhin-1.1.18.apk",
   "mandatory": false,
-  "notes": "Valida fechas antes de guardar y muestra lo que el local deberia tener por fecha de vencimiento"
+  "notes": "Varias fechas por producto al entregar, fecha sugerida desde la carga del camion y recordatorio de conteo"
 }
