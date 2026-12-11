@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.16",
-  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.16/prodhin-1.1.16.apk",
+  "latestVersion": "1.1.17",
+  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.17/prodhin-1.1.17.apk",
   "mandatory": false,
-  "notes": "Existencia por fecha de vencimiento, cambio pelo a pelo, escaneo de códigos de barra y envasados en paquetes"
+  "notes": "Valida fechas antes de guardar y muestra lo que el local deberia tener por fecha de vencimiento"
 }
