@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.21",
-  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.21/prodhin-1.1.21.apk",
+  "latestVersion": "1.1.22",
+  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.22/prodhin-1.1.22.apk",
   "mandatory": false,
-  "notes": "Descuadre al contar, resumen para el cliente y stock del camion por fecha"
+  "notes": "Total de Mis entregas mas compacto"
 }
