@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.22",
-  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.22/prodhin-1.1.22.apk",
+  "latestVersion": "1.1.23",
+  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.23/prodhin-1.1.23.apk",
   "mandatory": false,
-  "notes": "Total de Mis entregas mas compacto"
+  "notes": "Cierre del dia del camion, cajas plasticas bajadas por venta y buscador de tipos"
 }
