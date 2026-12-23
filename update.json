@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.1.23",
-  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.23/prodhin-1.1.23.apk",
+  "latestVersion": "1.1.24",
+  "apkUrl": "https://github.com/aragontechsolutions-dev/prodhin-releases/releases/download/v1.1.24/prodhin-1.1.24.apk",
   "mandatory": false,
-  "notes": "Cierre del dia del camion, cajas plasticas bajadas por venta y buscador de tipos"
+  "notes": "Cierre del dia con fechas de vencimiento"
 }
